@@ -4,7 +4,7 @@ project(MyProject)
 include(FetchContent)
 FetchContent_Declare(
   googletest
-  URL https://github.com/google/googletest/archive/refs/heads/main.zip
+  URL https://github.com/google/googletest/archive/refs/tags/v1.18.0.tar.gz
 )
 FetchContent_MakeAvailable(googletest)
 
